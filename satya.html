@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Everything ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Background Hearts -->
+  <div class="hearts-container">
+    <div class="heart h1">❤️</div>
+    <div class="heart h2">💖</div>
+    <div class="heart h3">✨</div>
+    <div class="heart h4">💕</div>
+    <div class="heart h5">🌸</div>
+  </div>
+
+  <main class="card">
+    <!-- Glowing 3D Heart -->
+    <div class="pulse-heart">❤️</div>
+
+    <p class="tagline">WELCOME TO MY WORLD</p>
+
+    <!-- Glowing Names -->
+    <h1 class="glow-name">
+      <span>S</span><span>A</span><span>T</span><span>Y</span><span>A</span>
+    </h1>
+    <div class="heart-divider">🔒💖</div>
+    <h1 class="glow-name secondary">
+      <span>M</span><span>Y</span><span>&nbsp;</span><span>Q</span><span>U</span><span>E</span><span>E</span><span>N</span>
+    </h1>
+
+    <p class="typing-text">your smile makes my everyday brighter ✨</p>
+
+    <div class="cta-buttons">
+      <button class="btn btn-primary" onclick="openSurprise()">Open My Heart 🎁</button>
+    </div>
+  </main>
+
+  <!-- Interactive Modal Popup -->
+  <div id="surpriseModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeSurprise()">&times;</span>
+      <h2>You Make My Life Complete! 🌹</h2>
+      <p>I built this tiny world just to see you smile. Will you stay in my life forever?</p>
+      <button class="btn btn-primary" onclick="celebrate()">YES, FOREVER! ❤️</button>
+    </div>
+  </div>
+
+  <script>
+    function openSurprise() {
+      document.getElementById('surpriseModal').style.display = 'flex';
+    }
+    function closeSurprise() {
+      document.getElementById('surpriseModal').style.display = 'none';
+    }
+    function celebrate() {
+      alert("You just made Satya the happiest person alive! 🎉💖");
+      closeSurprise();
+    }
+  </script>
+</body>
+</html>

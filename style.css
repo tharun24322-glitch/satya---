@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at center, #2c001e 0%, #0a0008 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Floating Hearts Animation */
+.hearts-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.heart {
+  position: absolute;
+  font-size: 2rem;
+  opacity: 0.6;
+  animation: floatUp 8s infinite ease-in-out;
+}
+
+.h1 { left: 10%; animation-duration: 6s; }
+.h2 { left: 30%; animation-duration: 9s; animation-delay: 2s; }
+.h3 { left: 50%; animation-duration: 7s; animation-delay: 1s; }
+.h4 { left: 75%; animation-duration: 10s; animation-delay: 3s; }
+.h5 { left: 90%; animation-duration: 8s; animation-delay: 4s; }
+
+@keyframes floatUp {
+  0% { transform: translateY(100vh) scale(0.5) rotate(0deg); opacity: 0.2; }
+  50% { opacity: 0.8; }
+  100% { transform: translateY(-10vh) scale(1.2) rotate(360deg); opacity: 0; }
+}
+
+/* Central Romantic Card */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 105, 180, 0.2);
+  border-radius: 24px;
+  padding: 3rem 2rem;
+  text-align: center;
+  box-shadow: 0 0 50px rgba(255, 20, 147, 0.2);
+  z-index: 2;
+  max-width: 500px;
+  width: 90%;
+}
+
+/* Pulsing Heart */
+.pulse-heart {
+  font-size: 3.5rem;
+  animation: heartbeat 1.2s infinite ease-in-out;
+  margin-bottom: 0.5rem;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+}
+
+.tagline {
+  font-size: 0.85rem;
+  letter-spacing: 5px;
+  color: #ff77a9;
+  margin-bottom: 1.5rem;
+}
+
+/* Animated Letter Entrance */
+.glow-name {
+  font-size: 3.2rem;
+  font-weight: 900;
+  letter-spacing: 8px;
+  display: flex;
+  justify-content: center;
+}
+
+.glow-name span {
+  display: inline-block;
+  opacity: 0;
+  transform: scale(0);
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  background: linear-gradient(135deg, #fff 0%, #ff1493 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glow-name span:nth-child(1) { animation-delay: 0.2s; }
+.glow-name span:nth-child(2) { animation-delay: 0.3s; }
+.glow-name span:nth-child(3) { animation-delay: 0.4s; }
+.glow-name span:nth-child(4) { animation-delay: 0.5s; }
+.glow-name span:nth-child(5) { animation-delay: 0.6s; }
+.glow-name span:nth-child(6) { animation-delay: 0.7s; }
+.glow-name span:nth-child(7) { animation-delay: 0.8s; }
+.glow-name span:nth-child(8) { animation-delay: 0.9s; }
+
+.heart-divider {
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.typing-text {
+  font-size: 1.05rem;
+  color: #e0d0e0;
+  margin: 1.8rem 0;
+}
+
+/* Glowing Button */
+.btn-primary {
+  background: linear-gradient(45deg, #ff1493, #ff69b4);
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.5);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 35px rgba(255, 20, 147, 0.9);
+}
+
+/* Modal Popup */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.modal-content {
+  background: #1a0013;
+  border: 2px solid #ff1493;
+  padding: 2.5rem;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+  max-width: 400px;
+  box-shadow: 0 0 40px rgba(255, 20, 147, 0.6);
+}
+
+.modal-content h2 {
+  color: #ff69b4;
+  margin-bottom: 1rem;
+}
+
+.modal-content p {
+  color: #ccc;
+  margin-bottom: 1.5rem;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #ff69b4;
+}
+
+@keyframes popIn {
+  to { opacity: 1; transform: scale(1); }
+}
